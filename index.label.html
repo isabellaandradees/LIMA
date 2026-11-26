@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dados do cliente</title>
+</head>
+<body>
+
+    <h1>Dados do cliente</h1>
+	
+	<hr>
+	
+<!-- Grupo 1: Dados do Cliente -->
+    <fieldset>
+        <legend><strong>1. Dados do Cliente</strong></legend>
+            
+        <p>
+            <label for="nome">Nome Completo:*</label><br>
+            <input type="text" name="nome" id="nome">
+        </p>
+
+        <p>
+            <label for="email">E-mail:*</label><br>
+            <input type="email" name="email" id="email">
+        </p>
+
+        <p>
+            <label for="whatsapp">WhatsApp:*</label><br>
+            <input type="tel" name="whatsapp" id="whatsapp">
+        </p>
+    </fieldset>
+
+
+    <!--Fieldset: configuração de hardware-->
+
+    <fieldset>
+        <legend><strong>2. Configuração de Hardware</strong></legend>
+        <label for="gpu">Escolha a sua placa de vídeo:</label>
+        <select name="gpu" id="gpu">
+            <option value="gtx1650">Selecione uma GPU</option>
+            <option value="rtx3060">INVDIA GTX 1060</option>
+            <option value="rtx4060ti">INVDIA GTX 1070</option>
+            <option value="rtx4090">INVDIA GTX 1080</option>
+        </select>
+    <P>
+        <strong>Objetivo da máquina</strong><br>
+        <input type="radio" name="jogos" id="jogos" value="jogos" checked>
+        <label for="jogos">Jogos</label><br>
+
+        <input type="radio" name="streaming" id="Objetivo" value="streaming">
+        <label for="streaming">Streaming</label><br>
+
+        <input type="radio" name="Objetivo" id="trabalho" value="trabalho">
+        <label for="trabalho">Trabalho</label><br>
+    </fieldset>
+
+</body>
+</html>
