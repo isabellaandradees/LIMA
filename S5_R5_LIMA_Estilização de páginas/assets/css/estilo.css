@@ -1,0 +1,509 @@
+
+/* ==========================================
+   ARENA PRO SPORTS
+   Identidade visual: Esportiva Premium
+   ========================================== */
+
+
+/* 1. PALETA DE CORES */
+
+:root {
+    --azul: #101D32;
+    --azul-secundario: #1C304B;
+    --dourado: #B69A67;
+    --dourado-claro: #D5C29D;
+    --marfim: #F8F7F3;
+    --branco: #FFFFFF;
+    --grafite: #343B45;
+    --cinza: #777D84;
+    --borda: #E4E0D8;
+}
+
+
+/* 2. CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--marfim);
+    color: var(--grafite);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* 3. CABEÇALHO */
+
+#cabecalho-principal {
+    background-color: var(--azul);
+    color: var(--branco);
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 4px solid var(--dourado);
+}
+
+#cabecalho-principal h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    margin: 0 0 12px;
+}
+
+#cabecalho-principal p {
+    color: var(--dourado-claro);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+#cabecalho-principal hr {
+    width: 75px;
+    border: none;
+    border-top: 2px solid var(--dourado);
+    margin: 30px auto 0;
+}
+
+
+/* 4. CONTEÚDO PRINCIPAL */
+
+#conteudo-principal {
+    width: 90%;
+    max-width: 1250px;
+    margin: 55px auto;
+}
+
+
+/* 5. SEÇÕES */
+
+#conteudo-principal section {
+    background-color: var(--branco);
+    padding: 38px;
+    margin-bottom: 35px;
+    border: 1px solid var(--borda);
+    border-radius: 4px;
+    box-shadow: 0 5px 20px rgba(16, 29, 50, 0.04);
+}
+
+
+/* 6. TÍTULOS */
+
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 27px;
+    font-weight: normal;
+    color: var(--azul);
+    margin-top: 0;
+    margin-bottom: 22px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--borda);
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    border-bottom: 2px solid var(--dourado);
+    margin-top: 14px;
+    margin-bottom: -17px;
+}
+
+h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--azul-secundario);
+    font-size: 20px;
+    font-weight: normal;
+    margin-top: 32px;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+
+/* 7. LISTAS */
+
+.lista-categorias {
+    padding-left: 25px;
+}
+
+.lista-categorias > li {
+    margin-bottom: 20px;
+}
+
+.lista-categorias strong {
+    color: var(--azul);
+}
+
+.sublista-categorias {
+    padding-left: 25px;
+    margin-top: 8px;
+    color: var(--cinza);
+}
+
+.sublista-categorias li {
+    margin-bottom: 5px;
+}
+
+.lista-ranking {
+    padding-left: 25px;
+}
+
+.lista-ranking li {
+    padding: 5px 0;
+}
+
+.lista-ranking li::marker {
+    color: var(--dourado);
+    font-weight: bold;
+}
+
+
+/* 8. GLOSSÁRIO */
+
+.glossario-tecnico {
+    background-color: var(--marfim);
+    padding: 25px;
+    border-left: 3px solid var(--dourado);
+}
+
+.glossario-tecnico dt {
+    color: var(--azul);
+    margin-top: 15px;
+}
+
+.glossario-tecnico dd {
+    color: var(--cinza);
+    margin: 5px 0 18px 20px;
+}
+
+
+/* 9. TABELAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 22px;
+}
+
+caption {
+    text-align: left;
+    color: var(--azul);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 16px;
+    padding: 15px 0;
+}
+
+th {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 17px 12px;
+    text-align: left;
+    font-weight: normal;
+    letter-spacing: 0.4px;
+}
+
+td {
+    padding: 15px 12px;
+    border: 1px solid var(--borda);
+    vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F8F7F3;
+}
+
+tbody tr:hover {
+    background-color: #F0EDE5;
+    transition: 0.2s;
+}
+
+tfoot td {
+    background-color: var(--marfim);
+    color: var(--cinza);
+    padding: 15px;
+}
+
+
+/* 10. CATEGORIAS E ESTOQUE */
+
+.celula-categoria {
+    background-color: #EDE9E0;
+    color: var(--azul);
+    text-align: center;
+    font-weight: bold;
+}
+
+.status-estoque {
+    color: #426D56;
+    font-weight: bold;
+}
+
+.status-ultimas {
+    color: #9A7137;
+    font-weight: bold;
+}
+
+.status-esgotado {
+    color: #A34F4F;
+    font-weight: bold;
+}
+
+
+/* 11. FORNECEDORES */
+
+.tabela-suprimentos-pai {
+    border: 1px solid var(--borda);
+}
+
+.tabela-fornecedores-filha {
+    margin: 0;
+    font-size: 13px;
+}
+
+.tabela-fornecedores-filha th {
+    background-color: var(--azul-secundario);
+    padding: 12px 8px;
+}
+
+.tabela-fornecedores-filha td {
+    padding: 11px 8px;
+}
+
+
+/* 12. FORMULÁRIO */
+
+.formulario-cadastro {
+    margin-top: 25px;
+}
+
+.grupo-campos {
+    border: 1px solid var(--borda);
+    padding: 28px;
+    margin-bottom: 28px;
+    border-radius: 4px;
+}
+
+.grupo-campos legend {
+    color: var(--azul);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    padding: 0 12px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.campo-form label {
+    color: var(--azul);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--borda);
+    border-radius: 3px;
+    background-color: #FDFCFA;
+    color: var(--grafite);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: var(--dourado);
+    box-shadow: 0 0 0 2px rgba(182, 154, 103, 0.12);
+}
+
+.campo-form textarea {
+    resize: vertical;
+}
+
+
+/* 13. CAMPOS LADO A LADO */
+
+.linha-dupla {
+    display: flex;
+    gap: 22px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+
+/* 14. OPÇÕES */
+
+.grupo-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.campo-form .opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.opcao-inline input {
+    width: auto;
+    accent-color: var(--azul);
+}
+
+
+/* 15. BOTÕES */
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.acoes-formulario button {
+    padding: 14px 25px;
+    border: 1px solid var(--azul);
+    border-radius: 3px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-limpar {
+    background-color: var(--branco);
+    color: var(--azul);
+}
+
+.btn-limpar:hover {
+    background-color: var(--marfim);
+    border-color: var(--dourado);
+}
+
+.btn-enviar {
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+.btn-enviar:hover {
+    background-color: var(--dourado);
+    border-color: var(--dourado);
+    color: var(--azul);
+}
+
+
+/* 16. RODAPÉ */
+
+#rodape-principal {
+    background-color: var(--azul);
+    color: var(--branco);
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 3px solid var(--dourado);
+}
+
+#rodape-principal hr {
+    display: none;
+}
+
+#rodape-principal p {
+    margin: 0;
+    color: var(--dourado-claro);
+}
+
+
+/* 17. RESPONSIVIDADE - TABLETS */
+
+@media screen and (max-width: 760px) {
+
+    #conteudo-principal {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+    #conteudo-principal section {
+        padding: 22px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 29px;
+    }
+
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+}
+
+
+/* 18. RESPONSIVIDADE - CELULARES */
+
+@media screen and (max-width: 480px) {
+
+    #cabecalho-principal {
+        padding: 40px 15px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 24px;
+    }
+
+    #cabecalho-principal p {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    #conteudo-principal section {
+        padding: 17px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .grupo-opcoes {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    .acoes-formulario button {
+        width: 100%;
+    }
+
+    #secao-tabela-produtos,
+    #secao-cadeia-suprimentos {
+        overflow-x: auto;
+    }
+
+}
+
+
+
